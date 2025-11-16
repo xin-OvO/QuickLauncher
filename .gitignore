@@ -13,4 +13,11 @@ xcuserdata/
 # 临时文件
 *.swp
 *.tmp
-
+# Xcode 临时 / 用户配置
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
